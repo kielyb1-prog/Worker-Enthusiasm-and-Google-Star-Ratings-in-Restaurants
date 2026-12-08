@@ -1,6 +1,6 @@
 ## Project: STA 145, Fall 2026, Final Project Individual
 # Located:    Google Sheets
-# File Name:  Kiely.R
+# File Name:  Kielyb-final_project.R
 # Date:       2026_9_16
 # Who:        Brody Kiely
 
